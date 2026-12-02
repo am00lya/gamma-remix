@@ -27,6 +27,7 @@ is versus how listenable the music stays.
 - [Make sham and control files](#make-sham-and-control-files)
 - [Chrome extension](#chrome-extension)
 - [Development](#development)
+- [License](#license)
 
 ## Install
 
@@ -1033,3 +1034,7 @@ See [Test the extension](#test-the-extension) for what each runner checks.
 ```sh
 .venv-stems.nosync/bin/gamma40 modulate song.wav out_stems.wav --mode stems --stems other
 ```
+
+## License
+
+This project is released under the MIT License. See [LICENSE](LICENSE).
