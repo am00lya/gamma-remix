@@ -4,10 +4,21 @@
   "short_name": "gamma40",
   "version": "0.1.0",
   "description": "Adds a 40 Hz amplitude modulation to audio and video on sites you turn it on for. Off by default on every site.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "permissions": ["storage", "activeTab"],
   "action": {
     "default_title": "gamma40",
-    "default_popup": "src/popup.html"
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
   },
   "content_scripts": [
     {

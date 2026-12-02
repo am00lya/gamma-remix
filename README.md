@@ -1029,6 +1029,15 @@ node --test extension/test/*.test.js                   # unit tests, about 1 s
 
 See [Test the extension](#test-the-extension) for what each runner checks.
 
+### Regenerate the extension's icons
+
+A standard-library script draws the icons in `extension/icons/`. After you change it, run it
+again and commit the new PNG files; a test checks that the committed icons match the script:
+
+```sh
+.venv/bin/python extension/icons/make_icons.py
+```
+
 ### Run stems mode with the real model
 
 ```sh
