@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>gamma40 live test</title>
+  <style>
+    body { font: 14px/1.4 system-ui, sans-serif; margin: 16px; }
+    #log { white-space: pre-wrap; font-family: ui-monospace, monospace; font-size: 12px; }
+    iframe { border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <h1>gamma40 live test</h1>
+  <p>Runs the real <code>src/graph.js</code> and <code>src/controller.js</code> against real
+    media elements with a fake <code>chrome</code>, records the controller's audio output and
+    uploads it to the local test server. Started by <code>extension/test/run_live.py</code>.</p>
+  <p id="status">starting…</p>
+  <div id="media"></div>
+  <div id="log"></div>
+  <script src="../src/graph.js"></script>
+  <script src="../src/controller.js"></script>
+  <script src="live.js"></script>
+</body>
+</html>

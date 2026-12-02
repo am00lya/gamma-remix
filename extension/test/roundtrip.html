@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>gamma40 round trip</title>
+  <style>
+    body { font: 14px/1.4 system-ui, sans-serif; margin: 16px; }
+    #log { white-space: pre-wrap; font-family: ui-monospace, monospace; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>gamma40 round-trip render</h1>
+  <p>Renders seeded test signals through <code>Gamma40Graph</code> in an
+    <code>OfflineAudioContext</code> and uploads the WAV files to the local test server.
+    Started by <code>extension/test/run_roundtrip.py</code>.</p>
+  <p id="status">starting…</p>
+  <div id="log"></div>
+  <script src="../src/graph.js"></script>
+  <script src="roundtrip.js"></script>
+</body>
+</html>

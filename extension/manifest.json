@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "gamma40 — 40 Hz audio modulator",
+  "short_name": "gamma40",
+  "version": "0.1.0",
+  "description": "Adds a 40 Hz amplitude modulation to audio and video on sites you turn it on for. Off by default on every site.",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_title": "gamma40",
+    "default_popup": "src/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "all_frames": true,
+      "match_about_blank": true,
+      "run_at": "document_idle",
+      "js": ["src/graph.js", "src/controller.js", "src/content.js"]
+    }
+  ]
+}

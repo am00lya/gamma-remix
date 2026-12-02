@@ -1,0 +1,26 @@
+# Virtual environments (.venv is a symlink to .venv.nosync, which iCloud Drive does not sync)
+.venv
+.venv.nosync/
+.venv-stems.nosync/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Generated audio output
+out/
+output/
+outputs/
+sweep*/
+
+# OS
+.DS_Store

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>gamma40</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>gamma40</h1>
+      <p id="host" class="host">&nbsp;</p>
+    </header>
+
+    <p class="desc">Adds a 40 Hz amplitude modulation to audio playing on this site.</p>
+
+    <div class="row toggle">
+      <input type="checkbox" id="enabled" role="switch" disabled>
+      <label for="enabled">On for this site</label>
+    </div>
+
+    <div class="row depth">
+      <label for="depth">Depth</label>
+      <input type="range" id="depth" min="0" max="100" step="1" value="40"
+             aria-valuetext="40%" disabled>
+      <output id="depth-value" for="depth">40%</output>
+    </div>
+
+    <fieldset class="mode">
+      <legend>Mode</legend>
+      <div class="radio">
+        <input type="radio" name="mode" id="mode-full" value="full" disabled>
+        <label for="mode-full">Full: whole signal</label>
+      </div>
+      <div class="radio">
+        <input type="radio" name="mode" id="mode-band" value="band" checked disabled>
+        <label for="mode-band">Band: mainly 300–2000 Hz</label>
+      </div>
+    </fieldset>
+
+    <p id="status" class="status" role="status" aria-live="polite">Checking this page…</p>
+    <p id="detail" class="detail" aria-live="polite"></p>
+    <p id="error" class="error" role="alert" hidden></p>
+  </main>
+  <script src="controller.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
