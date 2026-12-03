@@ -10,8 +10,8 @@ in the browser. See [Chrome extension](#chrome-extension).
 
 The idea comes from an [essay by Samarth Jajoo](https://jajoo.sh/gamma).
 
-This project makes no health claims. Whether listening to modulated audio has any effect on
-anyone is unproven. `gamma40` is a tool for exploring one tradeoff: how strong the modulation
+Whether listening to modulated audio has any effect on anyone is unproven. 
+`gamma40` is a tool for exploring one tradeoff: how strong the modulation
 is versus how listenable the music stays.
 
 ## Contents
